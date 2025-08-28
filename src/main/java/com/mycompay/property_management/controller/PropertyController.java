@@ -56,6 +56,7 @@ public class PropertyController {
 
     @DeleteMapping("/propertyDelete/{propertyId}")
     public void deleteProperties(@PathVariable Long propertyId){
+        System.out.println("yes");
         propertyService.deleteProperies(propertyId);
 
     }
